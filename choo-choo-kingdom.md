@@ -16,6 +16,7 @@ Contact: lipchuan@mrsuigamesstudio.com
 ## Play data (only if you say YES)
 **What we record**
 - A run finished: which biome, how long it lasted, how far you got and how it ended
+- Your train in that run: its carriages, how much damage they did, your skill levels, what you bought, how much material was left and the difficulty
 - A boss fight was won or lost
 - A biome was freed
 - The demo was finished
